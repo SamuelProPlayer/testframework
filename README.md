@@ -512,7 +512,7 @@ MIT License - Desenvolvido por SA Incorporadora (2026)
 
 ## 👨‍💻 Autor
 
-**Samuel Pro Player** - Desenvolvimento Full-Stack
+**Samuel de Lara** - UTFPR
 
 ---
 
